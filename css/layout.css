@@ -184,9 +184,12 @@ body {
     }
 
     .gallery-image {
-      width: 85%;
-      height: auto;
-    }
+    width: 85% !important;
+    height: auto !important;
+    display: block;
+    margin: 0 auto;
+}
+
 
 /* navbar */
 /* navbar */
