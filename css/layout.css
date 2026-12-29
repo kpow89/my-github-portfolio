@@ -143,7 +143,14 @@ body {
 
     /* Project Gallery */
 
-    #project-gallery {
+#top-nursing-image {
+    width: 90%;
+    max-width: none;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}    #project-gallery {
       display: flex;
       flex-direction: column;
       gap: 16px;
