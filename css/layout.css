@@ -144,7 +144,7 @@ body {
     /* Project Gallery */
 
 #project-header .gallery-image-container {
-    width: 90%;
+    width: 95%;
     max-width: none;
 }
 
@@ -159,8 +159,6 @@ body {
 
 /* Project Gallery */
 #project-gallery {
-
-
   
 }    #project-gallery {
       display: flex;
@@ -186,7 +184,7 @@ body {
     }
 
     .gallery-image {
-      width: 100%;
+      width: 95%;
       height: auto;
     }
 
@@ -255,10 +253,9 @@ body {
     margin: 225px 275px;
   }
 }
-img {
-    max-width: 95%;
-    height: auto;
-}/* Extra large devices (large laptops and desktops, 1200px and below) */
+
+
+/* Extra large devices (large laptops and desktops, 1200px and below) */
 @media only screen and (max-width: 1200px) {
   #main-content {
     margin: 225px 175px;
