@@ -143,13 +143,22 @@ body {
 
     /* Project Gallery */
 
-#top-nursing-image {
-    width: 90%;
+#project-header .gallery-image-container {
+    width: 100%;
     max-width: none;
+}
+
+#top-nursing-image {
+    width: 100% !important;
+    max-width: none !important;
     height: 350px;
     object-fit: cover;
     display: block;
     margin: 0 auto;
+}
+
+
+  
 }    #project-gallery {
       display: flex;
       flex-direction: column;
