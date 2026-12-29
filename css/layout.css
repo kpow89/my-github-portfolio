@@ -149,14 +149,13 @@ body {
 }
 
 #top-nursing-image {
-    width: 90% !important;
-    max-width: 90% !important;
-    height: 405px;
+    width: 90%;
+    max-width: 90%;
+    height: 300px !important;
     object-fit: cover;
     display: block;
     margin: 0 auto;
 }
-
 /* Project Gallery */
 #project-gallery {
   
