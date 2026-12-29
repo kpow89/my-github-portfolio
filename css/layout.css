@@ -303,21 +303,22 @@ body {
 }
 /* Index page footer */
 .index-footer {
-    display: flex;
-    justify-content: center;
-    align-items: center;
     width: 100%;
+    display: block !important;
+    text-align: center !important;
     margin: 40px 0;
 }
 
 .index-footer .icon-link {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 0;
+    display: inline-block !important;
+    margin: 0 auto !important;
+    position: static !important;
 }
 
-/* Extra Extra large devices (large laptops and desktops, 1200px and below) */
+.index-footer .footer-icon {
+    display: block;
+    margin: 0 auto;
+}tra Extra large devices (large laptops and desktops, 1200px and below) */
 @media only screen and (max-width: 1600px) {
   #main-content {
     margin: 225px 275px;
