@@ -250,7 +250,61 @@ body {
 
 .project-link:visited {
     color: #2c6e91;
-}/* Extra Extra large devices (large laptops and desktops, 1200px and below) */
+}
+
+/* FIX MAIN PAGE LAYOUT */
+#main-content {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+}
+
+/* Keep portfolio header content organized */
+#portfolio-header {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* Stack About section vertically */
+#about-section {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* Stack projects section vertically */
+#my-work-section {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* Keep project cards in a row */
+.projects-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+/* Keep individual project cards properly sized */
+.project-card {
+    flex: 0 0 calc((100% - 32px) / 3);
+    max-width: calc((100% - 32px) / 3);
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+/* Extra Extra large devices (large laptops and desktops, 1200px and below) */
 @media only screen and (max-width: 1600px) {
   #main-content {
     margin: 225px 275px;
