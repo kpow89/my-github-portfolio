@@ -157,6 +157,9 @@ body {
     margin: 0 auto;
 }
 
+/* Project Gallery */
+#project-gallery {
+
 
   
 }    #project-gallery {
@@ -216,18 +219,27 @@ body {
 }
 
 .link-to-project {
-    margin-bottom: 18px;
-    line-height: 1.5;
+    margin: 0 0 12px 0;
+    padding: 0;
+    line-height: 1.4;
 }
 
 .project-link {
     display: block;
-    width: fit-content;
-    margin-top: 4px;
-    color: #2c6e91;
+    margin: 3px 0 0 0;
+    padding: 0;
+    color: #2c6e91 !important;
     font-weight: 600;
     text-decoration: none;
-    transition: color 0.2s ease;
+}
+
+.project-link:visited {
+    color: #2c6e91 !important;
+}
+
+.project-link:hover {
+    color: #16445e !important;
+    text-decoration: underline;
 }
 
 .project-link:hover {
