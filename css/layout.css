@@ -255,8 +255,10 @@ body {
     margin: 225px 275px;
   }
 }
-
-/* Extra large devices (large laptops and desktops, 1200px and below) */
+img {
+    max-width: 95%;
+    height: auto;
+}/* Extra large devices (large laptops and desktops, 1200px and below) */
 @media only screen and (max-width: 1200px) {
   #main-content {
     margin: 225px 175px;
