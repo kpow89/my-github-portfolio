@@ -301,8 +301,8 @@ body {
     justify-content: space-between;
     align-items: center;
 }
-/* Index page footer */
-.index-footer {
+/* /* Index page footer */
+/* .index-footer {
     width: 100%;
     display: block !important;
     text-align: center !important;
@@ -318,8 +318,7 @@ body {
 .index-footer .footer-icon {
     display: block;
     margin: 0 auto;
-}
-
+} */ 
 /* etra Extra large devices (large laptops and desktops, 1200px and below) */
 @media only screen and (max-width: 1600px) {
   #main-content {
