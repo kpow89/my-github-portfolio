@@ -389,12 +389,13 @@ body {
         white-space: nowrap;
     }
 
-    /* Main page content */
-    #main-content {
-        margin: 60px 20px 40px;
-        width: auto;
-    }
-
+  /* main content*/
+#main-content {
+    margin: 100px 20px 40px;
+    width: auto;
+    position: relative;
+    clear: both;
+}
     /* Project cards */
     .project-card {
         flex: 0 0 100%;
