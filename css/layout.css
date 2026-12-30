@@ -355,14 +355,8 @@ body {
   }
 }
 
-/* Small devices (phones, 600px and below) */
+/* Mobile devices */
 @media only screen and (max-width: 600px) {
-
-    /* Main content */
-    #main-content {
-        margin: 60px 20px;
-        width: auto;
-    }
 
     /* Navbar */
     .navbar {
@@ -374,7 +368,40 @@ body {
         gap: 15px;
         padding: 15px 20px;
         width: 100%;
+        position: relative;
+    }
+
+    /* Navigation links go underneath the name and contact button */
+    .nav-links {
+        position: static;
+        transform: none;
+        order: 3;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+        padding-top: 5px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+        white-space: nowrap;
+    }
+
+    /* Main page content */
+    #main-content {
+        margin: 60px 20px 40px;
+        width: auto;
+    }
+
+    /* Project cards */
+    .project-card {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .projects-container {
+        width: 100%;
     }
 }
-
-
